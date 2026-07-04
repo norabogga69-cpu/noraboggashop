@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>NORABOGGA | 성인용품 입문 & 정보 가이드</title>
+  <meta name="description" content="성인용품 추천, 입문 가이드, 사용법, 소재, 세척, 안전까지 한 번에 이해하는 정보 허브">
+</head>
+
+<body>
+
+<header>
+  <h1>NORABOGGA 성인용품 정보 허브</h1>
+  <p>성인용품은 어렵지 않습니다. 정확한 정보가 기준입니다.</p>
+</header>
+
+<section id="search">
+  <h2>AI 검색</h2>
+  <input type="text" placeholder="성인용품 추천, 사용법, 입문 가이드 검색">
+</section>
+
+<section id="categories">
+
+  <h2>입문 가이드</h2>
+  <p>성인용품의 기본 개념과 선택 기준</p>
+
+  <h2>남성 입문</h2>
+  <p>남성용 제품 종류와 사용법</p>
+
+  <h2>여성 입문</h2>
+  <p>여성 기준의 제품 이해와 선택 방법</p>
+
+  <h2>커플 가이드</h2>
+  <p>커플 관계 개선 및 플레이 확장 가이드</p>
+
+  <h2>소재와 안전</h2>
+  <p>실리콘, TPE, ABS 등 안전한 재질 설명</p>
+
+  <h2>러브젤</h2>
+  <p>종류와 사용법, 민감성 기준 선택 방법</p>
+
+  <h2>세척 & 보관</h2>
+  <p>위생과 제품 수명 관리 방법</p>
+
+  <h2>은밀배송</h2>
+  <p>프라이버시 보호 배송 구조 설명</p>
+
+</section>
+
+<footer>
+  <p>NORABOGGA 정보 기반 성인용품 가이드</p>
+</footer>
+
+</body>
+</html>
